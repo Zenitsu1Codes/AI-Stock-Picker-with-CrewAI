@@ -42,15 +42,16 @@ stock-picker/
 │
 ├── main.py
 ├── crew.py
-├── push_tool.py
 ├── requirements.txt
 ├── README.md
-├── .env
-│
+|
 ├── config/
 │   ├── agents.yaml
 │   └── tasks.yaml
 │
+├── tools/
+|   |──push_tool.py
+|
 └── memory/
     ├── long_term_memory_storage.db
     └── ...
